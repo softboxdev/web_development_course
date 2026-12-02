@@ -97,7 +97,7 @@ sqlite3 --version
 3. **Если команда не найдена** (сообщение `command not found`), установите пакет. В Rosa Linux используется менеджер пакетов `dnf`:
 
 ```bash
-sudo dnf install sqlite3
+sudo dnf install sqlite3-tools
 ```
 
 Введите пароль администратора. После установки снова проверьте версию командой `sqlite3 --version`.
